@@ -11,3 +11,9 @@ Cette vue arborescente correspond à une architecture réelle du dossier recueil
  - dossier *(thermodynamique)*
    - fichier latex *(conduction thermique.tex)*
       - environnement ```exo``` *(Résolution numérique de la diffusion thermique)*
+
+### Données affiliées aux exercices
+
+Chaque exercice possède plusieurs caractéristiques, représentées par des données visuelles différentes.
+ - Nom  *(Résolution numérique de la diffusion thermique)*
+ - [Type](https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg)
