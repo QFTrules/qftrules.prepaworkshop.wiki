@@ -2,4 +2,4 @@ Cette vue arborescentes affiche l'ensemble des exercices présents dans le dossi
 
 La vue arborerscente est organisée de la façon suivante : 
  > thème (THERMODYNAMIQUE)
-   > chapitre (conduction thermique) 
+   - chapitre (conduction thermique) 
