@@ -4,6 +4,7 @@ La vue arborescente est organisée de la façon suivante *(exemple entre parenth
  - thème *(THERMODYNAMIQUE)*
    - chapitre *(conduction thermique)*
      - exercice *(Résolution numérique de la diffusion thermique)*
+
 Cette vue arborescente correspond à une architecture réelle du dossier recueil de la forme : 
  - dossier **(thème)**
    - fichier latex **(chapitre)**
