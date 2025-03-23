@@ -1,1 +1,1 @@
-test
+Cette vue arborescentes affiche l'ensemble des exercices présents dans le dossier recueil.
