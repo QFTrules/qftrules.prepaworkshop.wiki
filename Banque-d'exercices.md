@@ -1,5 +1,5 @@
 Cette vue arborescentes affiche l'ensemble des exercices présents dans le dossier recueil dont le chemin d'accès est défini par la variable ```banque.path```. La valeur par défaut de cette variable est le dossier local de l'extension ```./recueil```, qui contient quelques sous-dossiers thématiques et fichiers latex de chapitres d'exercices pour l'exemple. 
 
 La vue arborerscente est organisée de la façon suivante : 
- - > thème (THERMODYNAMIQUE)
-   - > chapitre (conduction thermique) 
+ > thème (THERMODYNAMIQUE)
+   > chapitre (conduction thermique) 
