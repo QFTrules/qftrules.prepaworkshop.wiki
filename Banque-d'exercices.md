@@ -16,6 +16,6 @@ Cette vue arborescente correspond à une architecture réelle du dossier recueil
 
 Chaque exercice possède plusieurs caractéristiques, représentées par des données visuelles différentes.
  - Nom  : Résolution numérique de la diffusion thermique
-<img src="[image.jpg](https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg])" alt="Description" width="300" height="200">
+<img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg" alt="Description" width="300" height="200">
  - Type : [[https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg]]
  - Difficulté : ```***```
