@@ -15,15 +15,14 @@ Cette vue arborescente correspond à une architecture réelle du dossier recueil
 ### Données affiliées aux exercices
 
 Chaque exercice possède plusieurs caractéristiques, représentées par des données visuelles différentes. Ainsi l'exercice cité ci-dessus apparaît dans la vue arborescente comme
-<div align="center">
-  <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg" alt="Type" width="20"> Résolution numérique de la diffusion thermique ★★★
-</div> 
+
+  > <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg" alt="Type" width="20"> Résolution numérique de la diffusion thermique ★★★
 
 
 Ces données, listées de gauche à droite, sont les suivantes.
- - Type : <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg" alt="Type" width="20">
- - Nom  : Résolution numérique de la diffusion thermique
- - Difficulté : ```***```
+ - <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg" alt="Type" width="20"> : Type
+ - Résolution numérique de la diffusion thermique : Nom
+ - ★★★ : Difficulté
 
 Le type d'exercices précise de quel nature ou à quel usage se destine l'exercice. Les types d'exercices disponibles sont : 
 - python : <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg" alt="Type" width="20">
