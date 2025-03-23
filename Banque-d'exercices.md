@@ -15,8 +15,6 @@ Cette vue arborescente correspond à une architecture réelle du dossier recueil
 ### Données affiliées aux exercices
 
 Chaque exercice possède plusieurs caractéristiques, représentées par des données visuelles différentes. Ces données, listées de gauche à droite, sont les suivantes.
- - <div> 
-  Type : <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg" alt="Type" width="20">
-</div>
+ - Type : <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg" alt="Type" width="20" text-align: center>
  - Nom  : Résolution numérique de la diffusion thermique
  - Difficulté : ```***```
