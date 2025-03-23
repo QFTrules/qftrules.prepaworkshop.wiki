@@ -6,6 +6,6 @@ La vue arborescente est organisée de la façon suivante *(exemple entre parenth
      - exercice *(Résolution numérique de la diffusion thermique)*
 
 Cette vue arborescente correspond à une architecture réelle du dossier recueil de la forme : 
- - dossier **(thème)**
-   - fichier latex **(chapitre)**
-      - environnement ```exo``` **(exercice)**
+ - dossier *(thermodynamique)
+   - fichier latex *(conduction thermique.tex)*
+      - environnement ```exo``` *(Résolution numérique de la diffusion thermique)*
