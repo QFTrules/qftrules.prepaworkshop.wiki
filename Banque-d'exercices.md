@@ -1,1 +1,1 @@
-Cette vue arborescentes affiche l'ensemble des exercices présents dans le dossier recueil.
+Cette vue arborescentes affiche l'ensemble des exercices présents dans le dossier recueil dont le chemin d'accès est défini par la variable ```banque.path```.
