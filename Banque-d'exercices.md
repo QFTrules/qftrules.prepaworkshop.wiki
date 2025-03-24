@@ -20,9 +20,9 @@ Chaque exercice possède plusieurs caractéristiques, représentées par des don
 
 
 Ces données, listées de gauche à droite, sont les suivantes.
- - <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg" alt="Type" width="20"> : Type
- - Résolution numérique de la diffusion thermique : Nom
- - ★★★ : Difficulté
+ - <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg" alt="Type" width="20"> : type d’exercice ;
+ - Résolution numérique de la diffusion thermique : nom de l’exercice ;
+ - ★★★ : difficulté de l’exercice (nombre d’étoiles illimitée).
 
 Le type d'exercices précise de quel nature ou à quel usage se destine l'exercice. Les types d'exercices disponibles sont : 
 - capacité numérique en python : <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/file_type_python.svg" alt="Type" width="20">
