@@ -1,0 +1,3 @@
+L’utilisateur peut configurer l’extension [Prépa Workshop](https://marketplace.visualstudio.com/items?itemName=qft-rules.prepa-workshop), en modifiant : 
+- les [paramètres utilisateurs](https://github.com/QFTrules/qftrules.prepaworkshop/wiki/Paramètres-utilisateur) utilisés par les commandes de l’extension ;
+- les [raccourcis clavier](https://github.com/QFTrules/qftrules.prepaworkshop/wiki/Raccourscis-clavier) des commandes de l’extension.
