@@ -51,4 +51,4 @@ Il est possible de créer un nouvel exercice de trois façons différentes.
  - En cliquant sur l’icône <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/plus-solid_dark.svg" alt="Type" width="20"> dans la vue arborescente sur la ligne indiquant le chapitre.
  - En cliquant sur l’icône <img src="https://github.com/QFTrules/qftrules.prepaworkshop/blob/master/images/plus-solid_dark.svg" alt="Type" width="20"> dans la vue arborescente sur la ligne indiquant le chapitre, de sorte à ouvrir le fichier source latex, puis : 
    - en commançant à taper ```exo``` puis en validant l’auto-complétion ;
-   - en définissant manuellement l’exercice par sa difficulté, son type, et son nom.  
+   - en définissant manuellement l’exercice par sa difficulté, son type, et son nom, suivant la syntaxe indiquée plus haut.
